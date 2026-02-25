@@ -1,0 +1,8 @@
+flask
+flask-cors
+whisper
+torch
+transformers
+nltk
+pymongo
+openai

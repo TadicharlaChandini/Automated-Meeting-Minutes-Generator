@@ -1,0 +1,103 @@
+/* BACKDROP BLUR */
+.drawer-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(4px);
+  z-index: 999;
+}
+
+/* DRAWER BASE */
+.history-drawer {
+  position: fixed;
+  top: 0;
+  right: -420px;
+  width: 420px;
+  height: 100vh;
+  background: #ffffff;
+  box-shadow: -4px 0 12px rgba(0,0,0,0.15);
+  transition: right 0.3s ease, width 0.3s ease;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+}
+
+/* OPEN STATE */
+.history-drawer.open {
+  right: 0;
+}
+
+/* MAXIMIZED */
+.history-drawer.maximized {
+  width: 100vw;
+}
+
+.history-search {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+/* HEADER */
+.drawer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border-bottom: 1px solid #ddd;
+}
+
+.drawer-title {
+  color: #16a34a; /* green */
+  margin: 0;
+}
+
+/* HEADER BUTTONS */
+.drawer-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.icon-btn {
+  border: none;
+  background: #f3f4f6;
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* CONTENT */
+.drawer-content {
+  padding: 16px;
+  overflow-y: auto;
+}
+
+/* HISTORY CARD */
+.history-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 12px;
+  background: #fafafa;
+}
+
+.meeting-title {
+  color: #16a34a;
+  margin: 0;
+}
+
+.meeting-date {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.meeting-summary {
+  font-size: 14px;
+  margin-top: 6px;
+}
